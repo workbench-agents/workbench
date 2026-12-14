@@ -6,8 +6,8 @@
 
 <div align="center">
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dima-lurie/workbench/badge)](https://scorecard.dev/viewer/?uri=github.com/dima-lurie/workbench) ![macOS](https://img.shields.io/badge/macOS-supported-success?logo=apple) ![Linux](https://img.shields.io/badge/Linux-supported-success?logo=linux)<br>
-[![License](https://img.shields.io/github/license/dima-lurie/workbench)](LICENSE) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dimalurie)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/workbench-agents/workbench/badge)](https://scorecard.dev/viewer/?uri=github.com/workbench-agents/workbench) ![macOS](https://img.shields.io/badge/macOS-supported-success?logo=apple) ![Linux](https://img.shields.io/badge/Linux-supported-success?logo=linux)<br>
+[![License](https://img.shields.io/github/license/workbench-agents/workbench)](LICENSE) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dimalurie)
 
 </div>
 
@@ -16,7 +16,7 @@
 1. **Add the marketplace.** Paste into [Claude Code](https://code.claude.com/docs/en/overview):
 
    ```
-   /plugin marketplace add dima-lurie/workbench
+   /plugin marketplace add workbench-agents/workbench
    ```
 
 2. **Install the plugins.** One, or both:
@@ -46,8 +46,8 @@ Needs macOS or Linux, and [uv](https://docs.astral.sh/uv/).
 
 | Plugin | What it gives you | Start with | Repo |
 |---|---|---|---|
-| `caliper` | A repo's tooling for work with an AI agent: issues, a board, commits, releases and a Python gate. | `/caliper:init` | [dima-lurie/caliper](https://github.com/dima-lurie/caliper) |
-| `blueprint` | A design-record system: what a system should do, and why, kept next to the code. | `/blueprint:init` | [dima-lurie/blueprint](https://github.com/dima-lurie/blueprint) |
+| `caliper` | A repo's tooling for work with an AI agent: issues, a board, commits, releases and a Python gate. | `/caliper:init` | [workbench-agents/caliper](https://github.com/workbench-agents/caliper) |
+| `blueprint` | A design-record system: what a system should do, and why, kept next to the code. | `/blueprint:init` | [workbench-agents/blueprint](https://github.com/workbench-agents/blueprint) |
 
 ## How it works
 
@@ -57,7 +57,7 @@ Needs macOS or Linux, and [uv](https://docs.astral.sh/uv/).
 
 ## More
 
-- Each plugin's README says what it does and how to start: [caliper](https://github.com/dima-lurie/caliper#readme), [Blueprint](https://github.com/dima-lurie/blueprint#readme).
+- Each plugin's README says what it does and how to start: [caliper](https://github.com/workbench-agents/caliper#readme), [Blueprint](https://github.com/workbench-agents/blueprint#readme).
 - This repo takes no issues. Report a problem or propose something in the plugin's own repo: [CONTRIBUTING.md](CONTRIBUTING.md).
 - Report a vulnerability privately: [SECURITY.md](SECURITY.md).
 
