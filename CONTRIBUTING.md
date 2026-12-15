@@ -6,5 +6,6 @@ To propose something for a plugin or report a bug in it, open an issue in the pl
 
 - Blueprint: https://github.com/workbench-agents/blueprint/issues/new/choose
 - caliper: https://github.com/workbench-agents/caliper/issues/new/choose
+- level: https://github.com/workbench-agents/level/issues/new/choose
 
 Everyone who takes part follows the [Code of Conduct](CODE_OF_CONDUCT.md). To report a security vulnerability, follow [SECURITY.md](SECURITY.md).
