@@ -24,6 +24,16 @@
         "path": "plugin",
         "ref": "release"
       }
+    },
+    {
+      "name": "level",
+      "description": "The way-of-working rules for an AI coding agent, kept apart from the tooling that runs them: how it decides with you, reviews and splits work. Loaded into every session and subagent of a repo set up with level.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/workbench-agents/level.git",
+        "path": "plugin",
+        "ref": "release"
+      }
     }
   ]
 }

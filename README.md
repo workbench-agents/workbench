@@ -19,11 +19,12 @@
    /plugin marketplace add workbench-agents/workbench
    ```
 
-2. **Install the plugins.** One, or both:
+2. **Install the plugins.** Any of them:
 
    ```
    /plugin install caliper@workbench
    /plugin install blueprint@workbench
+   /plugin install level@workbench
    ```
 
 3. **Set up your repo.** Open it in Claude Code and run:
@@ -31,6 +32,7 @@
    ```
    /caliper:init
    /blueprint:init
+   /level:init
    ```
 
    Each walks you through its steps, one at a time.
@@ -39,6 +41,7 @@ You now have:
 
 - **With caliper:** a board, issue forms, git hooks, CI checks, a protected `main` and a release workflow. Your agent works issue by issue, through reviewed PRs.
 - **With Blueprint:** a tree of design records in `blueprint/`. Each decision, with its why, sits next to the code. *(Work in progress: the record commands work, the lifecycle skills do not exist yet.)*
+- **With level:** the way-of-working rules your agent follows, loaded into every session and subagent: how it decides with you, reviews and splits work.
 
 Needs macOS or Linux, and [uv](https://docs.astral.sh/uv/).
 
@@ -48,6 +51,7 @@ Needs macOS or Linux, and [uv](https://docs.astral.sh/uv/).
 |---|---|---|---|
 | `caliper` | A repo's tooling for work with an AI agent: issues, a board, commits, releases and a Python gate. | `/caliper:init` | [workbench-agents/caliper](https://github.com/workbench-agents/caliper) |
 | `blueprint` | A design-record system: what a system should do, and why, kept next to the code. | `/blueprint:init` | [workbench-agents/blueprint](https://github.com/workbench-agents/blueprint) |
+| `level` | The way-of-working rules for an AI coding agent, kept apart from the tooling that runs them. | `/level:init` | [workbench-agents/level](https://github.com/workbench-agents/level) |
 
 ## How it works
 
@@ -57,7 +61,7 @@ Needs macOS or Linux, and [uv](https://docs.astral.sh/uv/).
 
 ## More
 
-- Each plugin's README says what it does and how to start: [caliper](https://github.com/workbench-agents/caliper#readme), [Blueprint](https://github.com/workbench-agents/blueprint#readme).
+- Each plugin's README says what it does and how to start: [caliper](https://github.com/workbench-agents/caliper#readme), [Blueprint](https://github.com/workbench-agents/blueprint#readme), [level](https://github.com/workbench-agents/level#readme).
 - This repo takes no issues. Report a problem or propose something in the plugin's own repo: [CONTRIBUTING.md](CONTRIBUTING.md).
 - Report a vulnerability privately: [SECURITY.md](SECURITY.md).
 
