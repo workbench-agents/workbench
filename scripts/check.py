@@ -2,7 +2,7 @@
 
 Each entry is a git-subdir source on https://github.com/<owner>/<repo>.git at the branch `release`, sets no version
 (the plugin's own manifest, or its commits, give it), and has the name and description of the plugin's manifest.
-Prints what it found and exits 1 on the first entry that does not hold.
+Checks every entry, prints what it found, and exits 1 when one does not hold.
 """
 
 import json

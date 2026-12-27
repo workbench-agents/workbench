@@ -1,4 +1,4 @@
-# Dependabot keeps the actions the Scorecard workflow pins by commit up to date, a week after each release.
+# Dependabot keeps the actions the workflows pin by commit up to date, a week after each release.
 version: 2
 updates:
   - package-ecosystem: github-actions
