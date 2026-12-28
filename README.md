@@ -11,50 +11,38 @@
 
 </div>
 
+Three plugins for [Claude Code](https://code.claude.com/docs/en/overview), installed from here. Use one, or all of them.
+
+| Plugin | What it does |
+|---|---|
+| [**caliper**](https://github.com/workbench-agents/caliper#readme) | Takes each change from an issue to a reviewed PR and a release. For Python projects on GitHub. |
+| [**Blueprint**](https://github.com/workbench-agents/blueprint#readme) | Keeps your design decisions, and the reasons for them, next to the code. *Work in progress.* |
+| [**level**](https://github.com/workbench-agents/level#readme) | Sets how the agent works with you: when it decides, when it asks, and how its work is reviewed. |
+
 ## Try it
 
-1. **Add the marketplace.** Paste into [Claude Code](https://code.claude.com/docs/en/overview):
+1. **Add the marketplace.** Paste into Claude Code:
 
    ```
    /plugin marketplace add workbench-agents/workbench
    ```
 
-2. **Install the plugins.** Any of them:
+2. **Install a plugin.** For example, caliper:
 
    ```
    /plugin install caliper@workbench
-   /plugin install blueprint@workbench
-   /plugin install level@workbench
    ```
 
-3. **Set up your repo.** Open it in Claude Code and run:
+3. **Set up your repo.** Open it in Claude Code and run `/caliper:init`. It walks you through every step.
 
-   ```
-   /caliper:init
-   /blueprint:init
-   /level:init
-   ```
+For the others, put `blueprint` or `level` in place of `caliper`.
 
-   Each walks you through its steps, one at a time.
-
-You now have:
-
-- **With [caliper](https://github.com/workbench-agents/caliper#readme):** a board, issue forms, git hooks, CI checks, a protected `main` and a release workflow. Your agent works issue by issue, through reviewed PRs.
-- **With [Blueprint](https://github.com/workbench-agents/blueprint#readme):** a tree of design records in `blueprint/`. Each decision, with its why, sits next to the code. *(Work in progress: the record commands work, the lifecycle skills do not exist yet.)*
-- **With [level](https://github.com/workbench-agents/level#readme):** the way-of-working rules your agent follows, loaded into every session and subagent: how it decides with you, reviews and splits work.
-
-Needs macOS or Linux, and [uv](https://docs.astral.sh/uv/).
-
-## How it works
-
-- **It only lists.** Each plugin lives in a repo of its own, with its code, issues and releases.
-- **Releases only.** A plugin installs from its repo's `release` branch, never from `main`.
-- **Checked.** CI holds each entry against the plugin's own manifest on that branch.
+Needs macOS or Linux, [uv](https://docs.astral.sh/uv/) and git; caliper also needs the GitHub CLI.
 
 ## More
 
-- This repo takes no issues. Report a problem or propose something in the plugin's own repo: [CONTRIBUTING.md](CONTRIBUTING.md).
-- Report a vulnerability privately: [SECURITY.md](SECURITY.md).
+- This repo only lists the plugins. Each has a repo of its own, and installs from its latest release.
+- Report a problem or propose something in the plugin's own repo: [CONTRIBUTING.md](CONTRIBUTING.md). Report a vulnerability privately: [SECURITY.md](SECURITY.md).
 
 ## License
 
