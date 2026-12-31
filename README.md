@@ -16,7 +16,7 @@ Three plugins for [Claude Code](https://code.claude.com/docs/en/overview), insta
 | Plugin | What it does |
 |---|---|
 | [**caliper**](https://github.com/workbench-agents/caliper#readme) | Takes each change from an issue to a reviewed PR and a release. For Python projects on GitHub. |
-| [**Blueprint**](https://github.com/workbench-agents/blueprint#readme) | Keeps your design decisions, and the reasons for them, next to the code. *Work in progress.* |
+| [**Blueprint**](https://github.com/workbench-agents/blueprint#readme) | Keeps your design decisions, and the reasons for them, next to the code. *Work in progress, not ready for real work: you can try recording decisions and linking them to code.* |
 | [**level**](https://github.com/workbench-agents/level#readme) | Sets how the agent works with you: when it decides, when it asks, and how its work is reviewed. |
 
 ## Try it
